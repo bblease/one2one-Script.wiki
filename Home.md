@@ -1,1 +1,1 @@
-Welcome to the one2one-Script wiki!
+I'm currently working on documentation for one2one.
