@@ -34,8 +34,11 @@ Number operations are evaluated and the resulting calculation is pushed onto the
 Order of operations must be denoted using parentheses. 
 
     (4*5)+2
+
 and 
+
     4*5+2 
+
 will not yield the same result.
 
 #Booleans
