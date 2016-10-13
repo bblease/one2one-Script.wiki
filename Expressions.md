@@ -102,8 +102,8 @@ For statements follow the typical format for for statements in other languages. 
 
 The for statements below describe the same statement and will parse and interpret correctly.
 
-  for each i from 2 to 5 { <some statement> }
-  for i 2 5 { <some statement> }
+   for each i from 2 to 5 { <some statement> }
+   for i 2 5 { <some statement> }
 
 #While Loops
 
@@ -111,20 +111,20 @@ While statements follow the typical format from other languages.
 
 Ex:
 
-  n = 0
-  while n < 3
-    ++n
+    n = 0
+    while n < 3
+      ++n
 
 #Procedures
 
 Procedures, like variables are represented by a single letter. A typical procedure is defined like so:
 
-  function a(b)
-    b
+    function a(b)
+     b
 
 Calling a procedure is different than most languages.
 
-  run a(1)
+   run a(1)
 
 Correctly calls the above procedure.
 
@@ -132,8 +132,8 @@ Procedure calls can be used in any statement as a number.
 
 For instance:
 
-  c = (run a(2)) + (run a(3))
-  print c
+   c = (run a(2)) + (run a(3))
+   print c
 
 will print 5.
 
@@ -141,7 +141,7 @@ will print 5.
 
 Print statements are the same as any other language. Ex:
 
-  print 3
+   print 3
 
 #Increments
 
@@ -149,11 +149,11 @@ Increment statements will increment a variable by exactly one each time it's cal
 
 Ex:
 
-  a = 1
-  ++a
-  print a #will yield 2
+   a = 1
+   ++a
+   print a #will yield 2
 
-  #equivalent to b++
-  b = 1
-  b #yields current value
-  ++b #yields 2
+   #equivalent to b++
+   b = 1
+   b #yields current value
+   ++b #yields 2
